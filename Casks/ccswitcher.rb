@@ -1,13 +1,13 @@
 cask "ccswitcher" do
-  version "2.2.0"
-  sha256 arm:   "cee03a953aa73c9dc887fd653aa2a42fdd62559786c10f6b7f628ca19212e1c8",
-         intel: "cee03a953aa73c9dc887fd653aa2a42fdd62559786c10f6b7f628ca19212e1c8"
+  version "2.3.0"
+  sha256 arm:   "4ac05629ab5d7c2d51929b34defebdb105d8f4862e619cadf75bdf791267886d",
+         intel: "4ac05629ab5d7c2d51929b34defebdb105d8f4862e619cadf75bdf791267886d"
 
   on_arm do
-    url "https://github.com/XueshiQiao/CCSwitcher/releases/download/v2.2.0/CCSwitcher.dmg"
+    url "https://github.com/XueshiQiao/CCSwitcher/releases/download/v2.3.0/CCSwitcher.dmg"
   end
   on_intel do
-    url "https://github.com/XueshiQiao/CCSwitcher/releases/download/v2.2.0/CCSwitcher.dmg"
+    url "https://github.com/XueshiQiao/CCSwitcher/releases/download/v2.3.0/CCSwitcher.dmg"
   end
 
   name "CCSwitcher"
