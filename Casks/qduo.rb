@@ -1,13 +1,13 @@
 cask "qduo" do
-  version "26.12.35"
-  sha256 arm:   "071935c5304f68ce37dffe1df141808b393ac11e816c41af5190af19a6853d06",
-         intel: "071935c5304f68ce37dffe1df141808b393ac11e816c41af5190af19a6853d06"
+  version "26.12.36"
+  sha256 arm:   "de18351aa9f9737ff05a9eef08d669cefdc9a9935d48009eb6ee94567d2e044f",
+         intel: "de18351aa9f9737ff05a9eef08d669cefdc9a9935d48009eb6ee94567d2e044f"
 
   on_arm do
-    url "https://github.com/XueshiQiao/qduo/releases/download/v26.12.35/QDuo.dmg"
+    url "https://github.com/XueshiQiao/qduo/releases/download/v26.12.36/QDuo.dmg"
   end
   on_intel do
-    url "https://github.com/XueshiQiao/qduo/releases/download/v26.12.35/QDuo.dmg"
+    url "https://github.com/XueshiQiao/qduo/releases/download/v26.12.36/QDuo.dmg"
   end
 
   name "QDuo"
