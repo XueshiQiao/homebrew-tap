@@ -1,13 +1,13 @@
 cask "xtools" do
-  version "26.11.15"
-  sha256 arm:   "3bd223c1fcf37360cee1fa24458b8d332e39cf3e9e2245f9b06659bbd79bcec3",
-         intel: "3bd223c1fcf37360cee1fa24458b8d332e39cf3e9e2245f9b06659bbd79bcec3"
+  version "26.12.16"
+  sha256 arm:   "c4c915ebab480efff77d673dc4ef8226c860a0d0f78ca1167e919270078a2bdc",
+         intel: "c4c915ebab480efff77d673dc4ef8226c860a0d0f78ca1167e919270078a2bdc"
 
   on_arm do
-    url "https://github.com/XueshiQiao/XTools/releases/download/v26.11.15/XTools.dmg"
+    url "https://github.com/XueshiQiao/XTools/releases/download/v26.12.16/XTools.dmg"
   end
   on_intel do
-    url "https://github.com/XueshiQiao/XTools/releases/download/v26.11.15/XTools.dmg"
+    url "https://github.com/XueshiQiao/XTools/releases/download/v26.12.16/XTools.dmg"
   end
 
   name "XTools"
