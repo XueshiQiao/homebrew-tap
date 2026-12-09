@@ -32,6 +32,15 @@ name does not.
 | `hypercapslock` | [HyperCapslock](https://github.com/XueshiQiao/HyperCapslock) | Caps Lock enhancement utility |
 | `netstat-cat` | [Netstat Cat](https://github.com/XueshiQiao/netstat-cat) | GUI application for netstat |
 
+Formulae (command-line programs, built from source):
+
+| Formula | Program | What it does |
+|---|---|---|
+| `attache` | [Attaché](https://github.com/XueshiQiao/Attache) | Terminal client for tmux on every host, with each pane's AI agent (`brew install XueshiQiao/tap/attache`) |
+
+Attaché's formula is updated by hand for each release; the cask pipeline below
+does not cover formulae.
+
 AnyDrag is no longer in this tap: it is in the official Homebrew cask repository now, so
 install it with `brew install --cask anydrag`. `tap_migrations.json` points the old
 `XueshiQiao/tap/anydrag` name at it.
